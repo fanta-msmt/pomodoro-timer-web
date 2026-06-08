@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setting</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="setting.css">
+  <script src="setting.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h3>setting</h3>
+
+    <div class="field">
+      <label for="timer-input">타이머 시간 (분)</label>
+      <input id="timer-input" type="number" min="1" max="60" placeholder="25">
+    </div>
+
+    <button class="btn btn-start" onclick="saveSetting()">설정 완료</button>
+  </div>
+</body>
+</html>
