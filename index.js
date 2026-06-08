@@ -16,7 +16,19 @@ function updateDisplay() {
   document.querySelector('.time').textContent = formatTime(remaining);
 }
 
-document.addEventListener('DOMContentLoaded', updateDisplay);
+function updateClock() {
+  const now = new Date();
+  const h = String(now.getHours()).padStart(2, '0');
+  const m = String(now.getMinutes()).padStart(2, '0');
+  const s = String(now.getSeconds()).padStart(2, '0');
+  document.getElementById('currentTime').textContent = `${h}:${m}:${s}`;
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  updateDisplay();
+  updateClock();
+  setInterval(updateClock, 1000);
+});
 
 function tick() {
   if (remaining <= 0) {
